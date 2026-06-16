@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Clock</title>
+
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#eee;
+}
+
+.clock{
+width:300px;
+height:300px;
+border:6px solid teal;
+border-radius:50%;
+position:relative;
+}
+
+.hand{
+position:absolute;
+top:50%;
+left:50%;
+transform-origin:0% 50%;
+}
+
+.hour{
+width:80px;
+height:6px;
+background:teal;
+animation:hour 20s linear infinite;
+}
+
+.minute{
+width:120px;
+height:3px;
+background:teal;
+animation:minute 5s linear infinite;
+}
+
+@keyframes hour{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+@keyframes minute{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="clock">
+<div class="hand hour"></div>
+<div class="hand minute"></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Blocks</title>
+
+<style>
+body{
+font-family:Arial;
+padding:40px;
+background:#eee;
+}
+
+.container{
+width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.block{
+display:flex;
+height:200px;
+overflow:hidden;
+position:relative;
+}
+
+.textPart{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#ddd;
+font-size:24px;
+}
+
+.imgPart{
+width:50%;
+overflow:hidden;
+position:relative;
+}
+
+.imgPart img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:1s;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0);
+transition:0.3s;
+}
+
+.block:hover .overlay{
+background:rgba(0,0,0,0.5);
+}
+
+.block:hover img{
+transform:scale(1.2);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="block">
+<div class="textPart">HELLO</div>
+<div class="imgPart">
+<img src="https://picsum.photos/400/300">
+<div class="overlay"></div>
+</div>
+</div>
+
+<div class="block">
+<div class="imgPart">
+<img src="https://picsum.photos/401/300">
+<div class="overlay"></div>
+</div>
+<div class="textPart">WORLD</div>
+</div>
+
+<div class="block">
+<div class="textPart">HOVER</div>
+<div class="imgPart">
+<img src="https://picsum.photos/402/300">
+<div class="overlay"></div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

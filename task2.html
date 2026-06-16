@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Doors</title>
+
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#eee;
+}
+
+.doors{
+width:500px;
+height:150px;
+position:relative;
+overflow:hidden;
+border:4px solid purple;
+}
+
+.text{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+z-index:1;
+}
+
+.panel{
+position:absolute;
+width:50%;
+height:100%;
+background:#8b2c63;
+z-index:2;
+}
+
+.left{left:0;}
+.right{right:0;}
+
+.doors:hover .left{
+animation:openLeft 2s forwards;
+}
+
+.doors:hover .right{
+animation:openRight 2s forwards;
+}
+
+.doors:not(:hover) .panel{
+animation:none;
+transform:none;
+}
+
+@keyframes openLeft{
+to{transform:translateX(-100%) rotate(-10deg);}
+}
+
+@keyframes openRight{
+to{transform:translateX(100%) rotate(10deg);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="doors">
+<div class="text">HELLO</div>
+<div class="panel left"></div>
+<div class="panel right"></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Завдання</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#eee;
+padding:40px;
+}
+
+
+.clock{
+width:300px;
+height:300px;
+border:6px solid teal;
+border-radius:50%;
+position:relative;
+margin:auto;
+}
+
+.center{
+width:12px;
+height:12px;
+background:teal;
+border-radius:50%;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+.hand{
+position:absolute;
+top:50%;
+left:50%;
+transform-origin:0% 50%;
+}
+
+.hour{
+width:80px;
+height:6px;
+background:teal;
+animation:hourRotate 20s linear infinite;
+}
+
+.minute{
+width:120px;
+height:3px;
+background:teal;
+animation:minuteRotate 5s linear infinite;
+}
+
+@keyframes hourRotate{
+from{ transform:rotate(0deg); }
+to{ transform:rotate(360deg); }
+}
+
+@keyframes minuteRotate{
+from{ transform:rotate(0deg); }
+to{ transform:rotate(360deg); }
+}
+
+
+
+.doors{
+width:500px;
+height:150px;
+margin:80px auto;
+position:relative;
+overflow:hidden;
+border:4px solid purple;
+}
+
+.text{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+z-index:1;
+}
+
+.panel{
+position:absolute;
+width:50%;
+height:100%;
+background:#8b2c63;
+transition:transform 2s;
+z-index:2;
+}
+
+.left{
+left:0;
+}
+
+.right{
+right:0;
+}
+
+.doors:hover .left{
+transform:translateX(-100%) rotate(-10deg);
+}
+
+.doors:hover .right{
+transform:translateX(100%) rotate(10deg);
+}
+
+.doors:not(:hover) .panel{
+transition:0s;
+}
+
+
+
+.grid{
+width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.block{
+display:flex;
+height:200px;
+overflow:hidden;
+position:relative;
+}
+
+.textPart{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+background:#ddd;
+}
+
+.imgPart{
+width:50%;
+overflow:hidden;
+position:relative;
+}
+
+.imgPart img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform 1s;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0);
+transition:0.3s;
+}
+
+.block:hover .overlay{
+background:rgba(0,0,0,0.5);
+}
+
+.block:hover img{
+transform:scale(1.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Завд 1 — Годинник</h2>
+
+<div class="clock">
+<div class="hand hour"></div>
+<div class="hand minute"></div>
+<div class="center"></div>
+</div>
+
+
+<h2>Завд 2 — Стулки</h2>
+
+<div class="doors">
+
+<div class="text">HELLO</div>
+
+<div class="panel left"></div>
+<div class="panel right"></div>
+
+</div>
+
+
+<h2>Завдання 3 — Блоки</h2>
+
+<div class="grid">
+
+<div class="block">
+
+<div class="textPart">HELLO WORLD</div>
+
+<div class="imgPart">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+<div class="overlay"></div>
+</div>
+
+</div>
+
+
+<div class="block">
+
+<div class="imgPart">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<div class="overlay"></div>
+</div>
+
+<div class="textPart">HELLO WORLD</div>
+
+</div>
+
+
+<div class="block">
+
+<div class="textPart">HELLO WORLD</div>
+
+<div class="imgPart">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<div class="overlay"></div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

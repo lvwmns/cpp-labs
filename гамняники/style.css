@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #cfd6dd;
+}
+
+
+header {
+    background: #1e2a38;
+    color: white;
+    padding: 15px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #27ae60;
+}
+
+
+.hero {
+    background: url("https://geology.com/world/world-map.gif") center/cover;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    background: rgba(255,255,255,0.7);
+    padding: 10px 20px;
+}
+
+
+.search-box {
+    background: #ddd;
+    margin: -40px auto 20px;
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.search-box input {
+    padding: 10px;
+    margin: 5px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #219150;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+.price {
+    color: green;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #2980b9;
+}
+
+/* FORM */
+.form {
+    background: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form input {
+    width: 95%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+
+footer {
+    background: #1e2a38;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

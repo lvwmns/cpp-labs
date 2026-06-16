@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eef3f8;
+}
+
+/* NAV */
+header {
+  background: #1e2a38;
+  color: white;
+  padding: 15px;
+}
+header .nav {
+  display: flex;
+  justify-content: space-between;
+}
+header a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+header a:hover {
+  text-decoration: underline;
+}
+
+/* BUTTON ANIMATION */
+button, .btn {
+  background: #27ae60;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover, .btn:hover {
+  background: rgb(29.661971831, 132.338028169, 73.014084507);
+}
+
+/* HERO */
+.hero {
+  background: url("https://picsum.photos/1200/400") center/cover;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.cards .card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+.cards .card:hover {
+  transform: scale(1.05);
+}
+.cards .card img {
+  width: 100%;
+}
+.cards .card .price {
+  color: green;
+}
+
+/* FORM */
+.form {
+  width: 300px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+/* ABOUT */
+.about {
+  padding: 40px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #1e2a38;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Форми</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+body{
+font-family:Arial;
+padding:20px;
+}
+
+
+
+.card-form{
+max-width:400px;
+background:#333;
+padding:20px;
+color:white;
+border-radius:10px;
+}
+
+.card-form input{
+width:100%;
+margin:10px 0;
+}
+
+
+
+.form{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.block{
+border:1px solid #ccc;
+padding:15px;
+}
+
+.full{
+grid-column:span 2;
+}
+
+@media (max-width:900px){
+.form{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TASK 1 -->
+
+<h2>Завдання 1 — Кредитна картка</h2>
+
+<div class="card-form">
+
+<input class="input" placeholder="Card Number">
+<input class="input" placeholder="Card Holder">
+
+<input class="input" placeholder="MM/YY">
+<input class="input" placeholder="CVV">
+
+</div>
+
+
+
+<h2>Завдання 2 — Бібліотека</h2>
+
+<input class="input" placeholder="Normal input">
+<input class="input valid" placeholder="Valid input">
+<input class="input invalid" placeholder="Invalid input">
+
+<br><br>
+
+<label><input type="checkbox" class="checkbox"> Checkbox</label>
+
+<br><br>
+
+<label><input type="radio" name="r" class="radio"> Option 1</label>
+<label><input type="radio" name="r" class="radio"> Option 2</label>
+
+<br><br>
+
+<button class="btn btn-green">OK</button>
+<button class="btn btn-red">Cancel</button>
+<button class="btn btn-disabled">Disabled</button>
+
+<br><br>
+
+<div class="btn-round green">✓</div>
+<div class="btn-round red">✕</div>
+
+<br><br>
+
+<textarea class="textarea"></textarea>
+
+
+<h2>Завдання 3 — Реєстрація</h2>
+
+<div class="form">
+
+<div class="block">
+<h3>Реєстрація</h3>
+<input class="input" placeholder="Login">
+<input class="input" placeholder="Email">
+<input class="input" type="password" placeholder="Password">
+</div>
+
+<div class="block">
+<h3>Персональні дані</h3>
+<input class="input" placeholder="Ім'я">
+<input class="input" placeholder="Прізвище">
+
+<label><input type="radio" name="gender"> Чоловік</label>
+<label><input type="radio" name="gender"> Жінка</label>
+
+<br><br>
+
+<input type="date" class="input">
+</div>
+
+<div class="block full">
+
+<label>
+<input type="checkbox"> Підписатися на розсилку
+</label>
+
+<br>
+
+<label>
+<input type="checkbox"> Погоджуюсь з правилами
+</label>
+
+<br><br>
+
+<button class="btn btn-green">Зареєструватися</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

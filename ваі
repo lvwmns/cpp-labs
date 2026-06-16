@@ -1,0 +1,22 @@
+.facebook{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\53bce4dc-5847-4aac-8056-46a1f97fe32b_icons_hw_module_3 (1).7z.32b\fb_gray.png");
+}
+
+.instagram{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\206b90a8-5f28-4cd6-8ed4-fbcdc6cc3595_icons_hw_module_3 (1).7z.595\insta_gray.png");
+}
+
+.youtube{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\87145a6a-e9b6-4a0e-a5ad-974edb9f3d13_icons_hw_module_3 (1).7z.d13\youtube_gray.png");
+}
+
+.facebook:hover{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\f95ad7c0-a347-4154-86b0-17a6b9cb2825_icons_hw_module_3 (1).7z.825\fb.png");
+}
+
+.instagram:hover{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\795bf32e-5254-4316-b910-a3e1c2ea197b_icons_hw_module_3 (1).7z.97b\insta.png");
+}
+
+.youtube:hover{
+background-image:url("c:\Users\Юра\AppData\Local\Temp\a0dcf085-6076-4b36-a6a3-89ffb4cb8ff5_icons_hw_module_3 (1).7z.ff5\youtube.png");
